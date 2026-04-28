@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="奇偶數判斷#1/奇偶數判斷#1.csproj" />
+  <Project Path="奇偶數判斷#2/奇偶數判斷#2.csproj" Id="2c9f16eb-f279-41a0-8696-9b1b4b31bcf4" />
+  <Project Path="迴圈倒置#1/迴圈倒置#1.csproj" Id="f35ec0ed-9ba9-4971-9700-833733b71b8b" />
+  <Project Path="迴圈倒置#2/迴圈倒置#2.csproj" Id="a936952c-8741-4211-8d48-b5289a9ad55c" />
+  <Project Path="閏年判斷/閏年判斷.csproj" Id="690cf3b0-5226-46ec-af1b-bd262bb6f693" />
+</Solution>
