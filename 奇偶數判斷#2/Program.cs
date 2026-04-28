@@ -65,6 +65,13 @@
             {
                 Console.Write(bnum+ ",");
             }
+
+            // Andy版本
+            //var sortedOddResult = oddList.OrderBy((num) => num);
+            //var sortedEvenResult = evenList.OrderBy(num => num);
+
+            //Console.WriteLine($"奇數: {string.Join(",", sortedOddResult)}");
+            //Console.WriteLine($"偶數: {string.Join(",", sortedEvenResult)}");
         }
     }
 }

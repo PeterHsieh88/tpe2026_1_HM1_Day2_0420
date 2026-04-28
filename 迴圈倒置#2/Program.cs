@@ -20,15 +20,15 @@
             //}
             Console.WriteLine("請輸入一整數");
             int num = int.Parse(Console.ReadLine());
-            int a = 0;
+            int layer = 0;
             Console.WriteLine("結果為");
             for (int i = num; i >= 1; i--)
             {
-                for (int j = 0; j <= a; j++)
+                for (int j = 0; j <= layer; j++)
                 {
                     Console.Write(i);
                 }
-                a++;
+                layer++;
                 Console.WriteLine();
             }
             

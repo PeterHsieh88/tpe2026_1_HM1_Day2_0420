@@ -8,14 +8,23 @@
             String input = Console.ReadLine();
             String[] numberArr = input.Split(',');
             Console.Write("結果:");
-            for (int i = numberArr.Length - 1; i >= 0; i--)
+            //for (int i = numberArr.Length - 1; i >= 0; i--)
+            //{
+            //    Console.Write(numberArr[i]);
+            //    if (i > 0)
+            //    {
+            //        Console.Write(",");
+            //    }
+            //}
+            for (var i = 0; i < numberArr.Length / 2; i++)
             {
-                Console.Write(numberArr[i]);
-                if (i > 0)
-                {
-                    Console.Write(",");
-                }
+                var lastnum = numberArr.Length - 1 - i;
+                var temp = numberArr[lastnum];
+                numberArr[lastnum] = numberArr[i];
+                numberArr[i] = temp;
             }
+
+            Console.WriteLine(string.Join(",",numberArr) );
 
         }
     }
